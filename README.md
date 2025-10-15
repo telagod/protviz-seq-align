@@ -1,5 +1,8 @@
 # Protein Alignment Color SVG (protviz)
 
+[![CI](https://github.com/telagod/protviz-seq-align/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/telagod/protviz-seq-align/actions/workflows/ci.yml)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Open%20App-brightgreen?logo=streamlit)](https://protviz-seq-align.streamlit.app/)
+
 ![Demo alignment PNG](assets/OGA_demo.png)
 
 一个极简、可复现的序列配色渲染工具：读取对齐后的蛋白质序列（FASTA 或 CLUSTAL），
@@ -59,7 +62,7 @@ uv run -m seqviz examples/aligned.fasta -o out_block.svg --style block --line-le
 
 - 启动：
   - `env UV_CACHE_DIR=.uv_cache uv run --with streamlit streamlit run webui/app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true --browser.gatherUsageStats false`
-- 使用：浏览器打开 `http://localhost:8501`，上传对齐文件或粘贴序列；侧栏可设置配色、每行字符数、字号、字距、列分组空隙、面板外框、共识行、整行星号、是否显示行内刻度，字体族与嵌入 TTF。预览白底；导出 PNG 可透明或指定底色。
+- 使用：浏览器打开 `http://localhost:8501`（或线上应用 [protviz-seq-align.streamlit.app](https://protviz-seq-align.streamlit.app/)），上传对齐文件或粘贴序列；侧栏可设置配色、每行字符数、字号、字距、列分组空隙、面板外框、共识行、整行星号、是否显示行内刻度，字体族与嵌入 TTF。预览白底；导出 PNG 可透明或指定底色。
 
 ## 平台说明
 
