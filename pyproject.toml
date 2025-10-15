@@ -1,0 +1,17 @@
+[project]
+name = "seqviz-protviz"
+version = "0.1.0"
+description = "Protein alignment color renderer (SVG/PNG) with CLI and Streamlit WebUI"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [ { name = "Research Graphics Tools" } ]
+
+[project.optional-dependencies]
+webui = [
+  "streamlit>=1.33.0",
+]
+
+[tool.seqviz]
+default-scheme = "rasmol-shapely"
+default-line-length = 100
+

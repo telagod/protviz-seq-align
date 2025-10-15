@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# uv virtualenv/cache
+.venv/
+.uv_cache/
+
+# Streamlit
+.streamlit/
+
+# Generated assets
+*.svg
+*.png
+
+# Fonts (kept tracked except custom drops)
+fonts/*.zip
+fonts/*.tar*
+
