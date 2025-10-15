@@ -1,5 +1,7 @@
 # Protein Alignment Color SVG (protviz)
 
+![Demo alignment PNG](assets/OGA_demo.png)
+
 一个极简、可复现的序列配色渲染工具：读取对齐后的蛋白质序列（FASTA 或 CLUSTAL），
 按氨基酸类别上色并导出 SVG，适用于研究生论文配图。
 
@@ -63,12 +65,13 @@ uv run -m seqviz examples/aligned.fasta -o out_block.svg --style block --line-le
 
 - Linux：见 `docs/USAGE-linux.md`
 - Windows：见 `docs/USAGE-windows.md`
+- Streamlit Cloud：见 `docs/DEPLOY-streamlit.md`
 
 ## 发布到 GitHub 的建议
 
 - 已提供 `.gitignore`，忽略 `.uv_cache/`、`.venv/`、生成的 `.svg/.png` 等。
 - 字体 `fonts/DejaVuSansMono.ttf` 来源于 DejaVu Fonts 2.37（许可参考其官方仓库）。
-- 如需 CI 或打包，可后续添加 GitHub Actions（例如构建演示站点或打包发布）。
+- 已内置最小 CI：`.github/workflows/ci.yml` 会在推送/PR 时运行 CLI 生成一份演示图并作为 artifact 上传。
 
 ## 设计原则
 

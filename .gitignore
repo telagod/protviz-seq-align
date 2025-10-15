@@ -9,11 +9,12 @@ __pycache__/
 # Streamlit
 .streamlit/
 
-# Generated assets
+# Generated assets (keep demo in assets/ tracked)
 *.svg
 *.png
+!assets/*.svg
+!assets/*.png
 
 # Fonts (kept tracked except custom drops)
 fonts/*.zip
 fonts/*.tar*
-
